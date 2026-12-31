@@ -21,7 +21,7 @@
 
 ---
 
-# 🇺🇸 Security Policy — BLOX-TAK-SERVER-GCP-PQC
+# 🇺🇸 Security Policy / 🇵🇱 Polityka Bezpieczeństwa
 
 EN: https://lnkd.in/p/dvpTrsfd
 
@@ -60,7 +60,7 @@ The **#BLOX-#TAK-#SERVER-#GCP-#PQC** infrastructure follows a **defense-in-depth
 
 <details>
 
-<summary>🇵🇱</summary>
+<summary>🇵🇱 [Kliknij Trójkąt Po Lewej Stronie Aby Rozwinąć Opis w Języku Polskim]</summary>
 
 ## 🇵🇱 Gotowość na Kryptografię Postkwantową (PQC) i Zagrożenie HNDL
 
@@ -127,9 +127,7 @@ PL: https://www.linkedin.com/posts/lukebluelox_analiza-incydentu-bezpiecze%C5%84
 
 <details>
 
-<summary>🇵🇱 [Kliknij Trójkąt Po Lewej Stronie Aby Rozwinąć Opis w Języku Polskim]</summary>
-
-# 🇵🇱 Polityka Bezpieczeństwa — BLOX-TAK-SERVER-GCP
+<summary>🇵🇱</summary>
 
 ### Wspierane Wersje
 
