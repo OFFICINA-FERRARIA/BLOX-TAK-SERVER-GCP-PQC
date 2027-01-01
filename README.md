@@ -13,7 +13,7 @@
 
 <br><br>
 
-**WORK IN PROGRESS - PQC IN NEW REPO:**<br>
+**WORK IN PROGRESS**<br>
 
 </div>
 
