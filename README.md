@@ -15,6 +15,8 @@
 
 **WORK IN PROGRESS**<br>
 
+https://github.com/OFFICINA-FERRARIA/BLOX-TAK-SERVER-GCP-PQC/blob/master/SECURITY.md
+
 </div>
 
 ---
