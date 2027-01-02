@@ -44,7 +44,7 @@ The **#BLOX-#TAK-#SERVER-#GCP-#PQC** infrastructure follows a **defense-in-depth
 
 ### Strategic Migration Plan & Action Order (2026–2032+)
 
-1. **Phase 1 — Immediate Tactical Countermeasure (Q4 2026 / Q1 2027)**
+:white_check_mark: 1. **Phase 1 — Immediate Tactical Countermeasure (Q4 2026 / Q1 2027)**
    * **Deploy Unique WireGuard PSKs:** Re-generate client tunnels with unique 256-bit `PresharedKey` (`wg genpsk`) values per EUD to mitigate **#HNDL** at the tunnel handshake layer (`Noise_IKpsk2_25519_ChaChaPoly_BLAKE2s`).
    * **Out-of-Band (OOB) Distribution & Rotation:** Distribute WireGuard configs / QR codes strictly via secure out-of-band channels (physical scan / offline transfer) and plan periodic PSK rotation.
 2. **Phase 2 — OS & National Standards Tracking (Jan – Mar 2027)**
@@ -77,7 +77,7 @@ Infrastruktura **#BLOX-#TAK-#SERVER-#GCP-#PQC** została zaprojektowana w oparci
 
 ### Strategiczny Plan Działania i Kolejność Zmian (2026–2032+)
 
-1. **Etap 1 — Natychmiastowa Ochrona Taktyczna (Q4 2026 / Q1 2027)**
+:white_check_mark: 1. **Etap 1 — Natychmiastowa Ochrona Taktyczna (Q4 2026 / Q1 2027)**
    * **Wdrożenie unikalnych kluczy PSK w WireGuardzie:** Ponowne wygenerowanie tuneli dla każdego urządzenia końcowego (EUD) z unikalnym 256-bitowym kluczem `PresharedKey` (`wg genpsk`), co zamyka lukę **#HNDL** na poziomie uścisku dłoni (`Noise_IKpsk2_25519_ChaChaPoly_BLAKE2s`).
    * **Bezpieczna dystrybucja (Out-of-Band) i rotacja:** Przekazywanie konfiguracji / kodów QR wyłącznie bezpiecznym kanałem poza pasmem (fizyczne skanowanie offline) oraz okresowa rotacja kluczy PSK.
 2. **Etap 2 — Monitorowanie Stosu Androida i Wykazów Krajowych (Styczeń – Marzec 2027)**
